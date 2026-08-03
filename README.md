@@ -73,8 +73,8 @@ This project is open to reuse under the [MIT License](LICENSE) — feel free to 
 ## Contact
 jasmine.247kaur@gmail.com
 
-- **Email:** jasmine.kaur@example.com
-- **GitHub:** [@jasminekaur](https://github.com/jasminekaur)
+- **Email:** jasmine.247kaur@gamil.com
+- **GitHub:** [@ jasminekaur-dev](https://github.com/ jasminekaur-dev)
 - **LinkedIn:** [linkedin.com/in/jasminekaur](https://linkedin.com/in/jasminekaur)
 
 ---
