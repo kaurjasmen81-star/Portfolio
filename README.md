@@ -4,7 +4,7 @@ Physics. Computing. Research.
 
 My personal portfolio website - a dark, space and physics themed single page built with plain HTML, CSS, and JavaScript. No frameworks, no build step, just a canvas based particle background, an orbiting-electron hero animation, and scroll-triggered reveals.
 
-**Live site:** 
+**Live site:**  [jasminekaur-dev/Portfolio]
 
 ## About
 
