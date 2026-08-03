@@ -1,12 +1,10 @@
 # Jasmine Kaur — Portfolio
 
-> Physics. Computing. Research.
+Physics. Computing. Research.
 
-My personal portfolio website — a dark, space-and-physics themed single page built with plain HTML, CSS, and JavaScript. No frameworks, no build step, just a canvas-based particle background, an orbiting-electron hero animation, and scroll-triggered reveals.
+My personal portfolio website - a dark, space and physics themed single page built with plain HTML, CSS, and JavaScript. No frameworks, no build step, just a canvas based particle background, an orbiting-electron hero animation, and scroll-triggered reveals.
 
-**Live site:** _add your live link here once deployed (see Deployment below)_
-
----
+**Live site:** 
 
 ## About
 
@@ -14,12 +12,12 @@ I'm a B.Sc. (Programme) Physical Sciences with Computer Science student at SGTB 
 
 ## Features
 
-- 🌌 **Interactive particle background** — a constellation of particles that drift and connect, reacting to your cursor
-- ⚛️ **Orbiting electron hero animation** — built with SVG and CSS keyframes
-- 🖱️ **Tilt-on-hover project cards** — subtle 3D tilt effect that follows the mouse
-- 📜 **Scroll-reveal animations** — sections fade and rise into view as you scroll, using `IntersectionObserver`
-- 🧭 **Orbit-style side navigation** — tracks your scroll position and highlights the active section
-- 📱 **Fully responsive** — adapts down to mobile screens
+- **Interactive particle background** - a constellation of particles that drift and connect, reacting to your cursor
+- **Orbiting electron hero animation** - built with SVG and CSS keyframes
+- **Tilt-on-hover project cards** - subtle 3D tilt effect that follows the mouse
+- **Scroll-reveal animations** - sections fade and rise into view as you scroll, using `IntersectionObserver`
+- **Orbit-style side navigation** - tracks your scroll position and highlights the active section
+- **Fully responsive** - adapts down to mobile screens.
 
 ## Tech Stack
 
@@ -32,10 +30,9 @@ No frameworks, no dependencies, no build tools — just open it in a browser.
 ```
 portfolio/
 ├── index.html          # everything lives here — markup, styles, and scripts
-├── assets/
-│   ├── hero-jasmine.jpg
-│   ├── about-jasmine.jpg
-│   └── quote-jasmine.jpg
+├── hero-jasmine.jpg
+├── about-jasmine.jpg
+├── quote-jasmine.jpg
 └── README.md
 ```
 
@@ -74,6 +71,7 @@ If you're forking or reusing this template:
 This project is open to reuse under the [MIT License](LICENSE) — feel free to fork it for your own portfolio, just don't reuse my personal content and photos as your own.
 
 ## Contact
+jasmine.247kaur@gmail.com
 
 - **Email:** jasmine.kaur@example.com
 - **GitHub:** [@jasminekaur](https://github.com/jasminekaur)
